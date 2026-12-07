@@ -739,6 +739,9 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:detaspace-wordmark */
     case DetaspaceWordmark = 'devicon:detaspace-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:developmentcontainers */
+    case Developmentcontainers = 'devicon:developmentcontainers';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:devicon */
     case Devicon = 'devicon:devicon';
 
@@ -1185,6 +1188,9 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:glitch */
     case Glitch = 'devicon:glitch';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:glpi */
+    case Glpi = 'devicon:glpi';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:gnome */
     case Gnome = 'devicon:gnome';
@@ -1654,6 +1660,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:kdeneon */
     case Kdeneon = 'devicon:kdeneon';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:kdenlive */
+    case Kdenlive = 'devicon:kdenlive';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:kdenlive-wordmark */
+    case KdenliveWordmark = 'devicon:kdenlive-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:keras */
     case Keras = 'devicon:keras';
 
@@ -1896,6 +1908,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:meteor-wordmark */
     case MeteorWordmark = 'devicon:meteor-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:micronaut */
+    case Micronaut = 'devicon:micronaut';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:micronaut-wordmark */
+    case MicronautWordmark = 'devicon:micronaut-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:microsoftgraph */
     case Microsoftgraph = 'devicon:microsoftgraph';
@@ -2382,6 +2400,9 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:polygon-wordmark */
     case PolygonWordmark = 'devicon:polygon-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:pony */
+    case Pony = 'devicon:pony';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:portainer */
     case Portainer = 'devicon:portainer';
