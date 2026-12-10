@@ -1066,6 +1066,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:frankenphp-wordmark */
     case FrankenphpWordmark = 'devicon:frankenphp-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:freebsd */
+    case Freebsd = 'devicon:freebsd';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:freebsd-wordmark */
+    case FreebsdWordmark = 'devicon:freebsd-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:fsharp */
     case Fsharp = 'devicon:fsharp';
 
@@ -2137,6 +2143,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:nomad-wordmark */
     case NomadWordmark = 'devicon:nomad-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:nomi */
+    case Nomi = 'devicon:nomi';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:nomi-wordmark */
+    case NomiWordmark = 'devicon:nomi-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:norg */
     case Norg = 'devicon:norg';
 
@@ -2925,6 +2937,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqube-wordmark */
     case SonarqubeWordmark = 'devicon:sonarqube-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubecloud */
+    case Sonarqubecloud = 'devicon:sonarqubecloud';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubecloud-wordmark */
+    case SonarqubecloudWordmark = 'devicon:sonarqubecloud-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:sourceengine */
     case Sourceengine = 'devicon:sourceengine';
