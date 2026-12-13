@@ -643,6 +643,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:css3-wordmark */
     case Css3Wordmark = 'devicon:css3-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:cubase */
+    case Cubase = 'devicon:cubase';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:cubase-wordmark */
+    case CubaseWordmark = 'devicon:cubase-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:cursor */
     case Cursor = 'devicon:cursor';
 
@@ -1534,6 +1540,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:jekyll-wordmark */
     case JekyllWordmark = 'devicon:jekyll-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:jellyfin */
+    case Jellyfin = 'devicon:jellyfin';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:jellyfin-wordmark */
+    case JellyfinWordmark = 'devicon:jellyfin-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:jenkins */
     case Jenkins = 'devicon:jenkins';
 
@@ -1930,6 +1942,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:microsoftsqlserver-wordmark */
     case MicrosoftsqlserverWordmark = 'devicon:microsoftsqlserver-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:mikrotik */
+    case Mikrotik = 'devicon:mikrotik';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:mikrotik-wordmark */
+    case MikrotikWordmark = 'devicon:mikrotik-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:minitab */
     case Minitab = 'devicon:minitab';
 
@@ -2284,6 +2302,9 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:oracle-wordmark */
     case OracleWordmark = 'devicon:oracle-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:oraclecloudintegrator */
+    case Oraclecloudintegrator = 'devicon:oraclecloudintegrator';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:ory */
     case Ory = 'devicon:ory';
 
@@ -2367,6 +2388,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:pixijs-wordmark */
     case PixijsWordmark = 'devicon:pixijs-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:plausible */
+    case Plausible = 'devicon:plausible';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:plausible-wordmark */
+    case PlausibleWordmark = 'devicon:plausible-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:playwright */
     case Playwright = 'devicon:playwright';
@@ -2944,6 +2971,18 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubecloud-wordmark */
     case SonarqubecloudWordmark = 'devicon:sonarqubecloud-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubecommunitybuild */
+    case Sonarqubecommunitybuild = 'devicon:sonarqubecommunitybuild';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubecommunitybuild-wordmark */
+    case SonarqubecommunitybuildWordmark = 'devicon:sonarqubecommunitybuild-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubeforide */
+    case Sonarqubeforide = 'devicon:sonarqubeforide';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:sonarqubeforide-wordmark */
+    case SonarqubeforideWordmark = 'devicon:sonarqubeforide-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:sourceengine */
     case Sourceengine = 'devicon:sourceengine';
 
@@ -3034,6 +3073,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:stata-wordmark */
     case StataWordmark = 'devicon:stata-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:statamic */
+    case Statamic = 'devicon:statamic';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:statamic-wordmark */
+    case StatamicWordmark = 'devicon:statamic-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:statuspage */
     case Statuspage = 'devicon:statuspage';
 
@@ -3111,6 +3156,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:svelte-wordmark */
     case SvelteWordmark = 'devicon:svelte-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:svg */
+    case Svg = 'devicon:svg';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:svg-wordmark */
+    case SvgWordmark = 'devicon:svg-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:svgo */
     case Svgo = 'devicon:svgo';
@@ -3630,6 +3681,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:xampp */
     case Xampp = 'devicon:xampp';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:xarray */
+    case Xarray = 'devicon:xarray';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:xarray-wordmark */
+    case XarrayWordmark = 'devicon:xarray-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:xcode */
     case Xcode = 'devicon:xcode';
