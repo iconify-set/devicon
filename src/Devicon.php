@@ -2215,6 +2215,9 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:oauth */
     case Oauth = 'devicon:oauth';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:obsidian */
+    case Obsidian = 'devicon:obsidian';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:ocaml */
     case Ocaml = 'devicon:ocaml';
 
@@ -2259,6 +2262,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:opengl */
     case Opengl = 'devicon:opengl';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:openshift */
+    case Openshift = 'devicon:openshift';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:openshift-wordmark */
+    case OpenshiftWordmark = 'devicon:openshift-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:openstack */
     case Openstack = 'devicon:openstack';
