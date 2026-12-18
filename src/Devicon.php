@@ -478,6 +478,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:chrome-wordmark */
     case ChromeWordmark = 'devicon:chrome-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:circle */
+    case Circle = 'devicon:circle';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:circle-wordmark */
+    case CircleWordmark = 'devicon:circle-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:clarity */
     case Clarity = 'devicon:clarity';
 
@@ -1264,6 +1270,9 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:goravel-wordmark */
     case GoravelWordmark = 'devicon:goravel-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:gorm */
+    case Gorm = 'devicon:gorm';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:gradle */
     case Gradle = 'devicon:gradle';
 
@@ -1675,6 +1684,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:kate */
     case Kate = 'devicon:kate';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:kcl */
+    case Kcl = 'devicon:kcl';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:kcl-wordmark */
+    case KclWordmark = 'devicon:kcl-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:kdeneon */
     case Kdeneon = 'devicon:kdeneon';
 
@@ -1920,6 +1935,9 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:metabase */
     case Metabase = 'devicon:metabase';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:metasploit */
+    case Metasploit = 'devicon:metasploit';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:meteor */
     case Meteor = 'devicon:meteor';
@@ -3159,6 +3177,9 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:surrealdb-wordmark */
     case SurrealdbWordmark = 'devicon:surrealdb-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:surveymonkey */
+    case Surveymonkey = 'devicon:surveymonkey';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:svelte */
     case Svelte = 'devicon:svelte';
