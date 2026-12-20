@@ -181,6 +181,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:apify-wordmark */
     case ApifyWordmark = 'devicon:apify-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:apiplatform */
+    case Apiplatform = 'devicon:apiplatform';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:apiplatform-wordmark */
+    case ApiplatformWordmark = 'devicon:apiplatform-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:apl */
     case Apl = 'devicon:apl';
 
@@ -478,6 +484,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:chrome-wordmark */
     case ChromeWordmark = 'devicon:chrome-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:cilium */
+    case Cilium = 'devicon:cilium';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:cilium-wordmark */
+    case CiliumWordmark = 'devicon:cilium-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:circle */
     case Circle = 'devicon:circle';
 
@@ -585,6 +597,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:consul-wordmark */
     case ConsulWordmark = 'devicon:consul-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:containerd */
+    case Containerd = 'devicon:containerd';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:containerd-wordmark */
+    case ContainerdWordmark = 'devicon:containerd-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:contao */
     case Contao = 'devicon:contao';
@@ -937,6 +955,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:eslint-wordmark */
     case EslintWordmark = 'devicon:eslint-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:etcd */
+    case Etcd = 'devicon:etcd';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:etcd-wordmark */
+    case EtcdWordmark = 'devicon:etcd-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:excalidraw */
     case Excalidraw = 'devicon:excalidraw';
 
@@ -954,6 +978,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:facebook */
     case Facebook = 'devicon:facebook';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:falco */
+    case Falco = 'devicon:falco';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:falco-wordmark */
+    case FalcoWordmark = 'devicon:falco-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:fastapi */
     case Fastapi = 'devicon:fastapi';
@@ -1780,6 +1810,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:latex */
     case Latex = 'devicon:latex';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:leaflet */
+    case Leaflet = 'devicon:leaflet';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:leaflet-wordmark */
+    case LeafletWordmark = 'devicon:leaflet-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:lean4-wordmark */
     case Lean4Wordmark = 'devicon:lean4-wordmark';
 
@@ -1803,6 +1839,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:linkedin-wordmark */
     case LinkedinWordmark = 'devicon:linkedin-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:linkerd */
+    case Linkerd = 'devicon:linkerd';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:linkerd-wordmark */
+    case LinkerdWordmark = 'devicon:linkerd-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:linux */
     case Linux = 'devicon:linux';
@@ -1887,6 +1929,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:markdown */
     case Markdown = 'devicon:markdown';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:mastodon */
+    case Mastodon = 'devicon:mastodon';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:mastodon-wordmark */
+    case MastodonWordmark = 'devicon:mastodon-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:materializecss */
     case Materializecss = 'devicon:materializecss';
@@ -2365,6 +2413,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:payloadcms-wordmark */
     case PayloadcmsWordmark = 'devicon:payloadcms-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:penpot */
+    case Penpot = 'devicon:penpot';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:penpot-wordmark */
+    case PenpotWordmark = 'devicon:penpot-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:perl */
     case Perl = 'devicon:perl';
 
@@ -2541,6 +2595,9 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:processwire-wordmark */
     case ProcesswireWordmark = 'devicon:processwire-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:projectidx */
+    case Projectidx = 'devicon:projectidx';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:prolog */
     case Prolog = 'devicon:prolog';
@@ -3310,6 +3367,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:tex */
     case Tex = 'devicon:tex';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:thanos */
+    case Thanos = 'devicon:thanos';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:thanos-wordmark */
+    case ThanosWordmark = 'devicon:thanos-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:thealgorithms */
     case Thealgorithms = 'devicon:thealgorithms';
 
@@ -3447,6 +3510,9 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:ubuntu-wordmark */
     case UbuntuWordmark = 'devicon:ubuntu-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:umami */
+    case Umami = 'devicon:umami';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:unifiedmodelinglanguage */
     case Unifiedmodelinglanguage = 'devicon:unifiedmodelinglanguage';
