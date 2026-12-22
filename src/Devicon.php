@@ -649,6 +649,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:cplusplus */
     case Cplusplus = 'devicon:cplusplus';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:crio */
+    case Crio = 'devicon:crio';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:crio-wordmark */
+    case CrioWordmark = 'devicon:crio-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:crystal */
     case Crystal = 'devicon:crystal';
 
@@ -1747,6 +1753,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:kibana-wordmark */
     case KibanaWordmark = 'devicon:kibana-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:knative */
+    case Knative = 'devicon:knative';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:knative-wordmark */
+    case KnativeWordmark = 'devicon:knative-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:knexjs */
     case Knexjs = 'devicon:knexjs';
 
@@ -1782,6 +1794,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:kubernetes-wordmark */
     case KubernetesWordmark = 'devicon:kubernetes-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:kyverno */
+    case Kyverno = 'devicon:kyverno';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:kyverno-wordmark */
+    case KyvernoWordmark = 'devicon:kyverno-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:labview */
     case Labview = 'devicon:labview';
@@ -1884,6 +1902,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:logstash-wordmark */
     case LogstashWordmark = 'devicon:logstash-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:longhorn */
+    case Longhorn = 'devicon:longhorn';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:longhorn-wordmark */
+    case LonghornWordmark = 'devicon:longhorn-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:lovable */
     case Lovable = 'devicon:lovable';
@@ -2887,6 +2911,12 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:rollup-wordmark */
     case RollupWordmark = 'devicon:rollup-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:rook */
+    case Rook = 'devicon:rook';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:rook-wordmark */
+    case RookWordmark = 'devicon:rook-wordmark';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:ros */
     case Ros = 'devicon:ros';
 
@@ -3004,6 +3034,9 @@ enum Devicon: string
     /** @see https://icones.js.org/collection/devicon?icon=devicon:sfml */
     case Sfml = 'devicon:sfml';
 
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:shipwright */
+    case Shipwright = 'devicon:shipwright';
+
     /** @see https://icones.js.org/collection/devicon?icon=devicon:shopware */
     case Shopware = 'devicon:shopware';
 
@@ -3027,6 +3060,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:slack-wordmark */
     case SlackWordmark = 'devicon:slack-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:snowflake */
+    case Snowflake = 'devicon:snowflake';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:snowflake-wordmark */
+    case SnowflakeWordmark = 'devicon:snowflake-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:socketio */
     case Socketio = 'devicon:socketio';
@@ -3285,6 +3324,12 @@ enum Devicon: string
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:systemverilog */
     case Systemverilog = 'devicon:systemverilog';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:tailscale */
+    case Tailscale = 'devicon:tailscale';
+
+    /** @see https://icones.js.org/collection/devicon?icon=devicon:tailscale-wordmark */
+    case TailscaleWordmark = 'devicon:tailscale-wordmark';
 
     /** @see https://icones.js.org/collection/devicon?icon=devicon:tailwindcss */
     case Tailwindcss = 'devicon:tailwindcss';
